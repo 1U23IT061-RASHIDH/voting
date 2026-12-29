@@ -11,6 +11,9 @@
 # production
 /build
 
+# runtime backend data
+/server/data
+
 # misc
 .DS_Store
 .env.local
